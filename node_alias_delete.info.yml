@@ -1,0 +1,7 @@
+name: 'Node Alias Delete Action'
+type: module
+description: 'Adds a bulk action to delete URL aliases for selected nodes.'
+core_version_requirement: ^11
+dependencies:
+  - drupal:node
+  - drupal:path_alias

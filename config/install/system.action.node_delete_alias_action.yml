@@ -1,0 +1,11 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - path_alias
+id: node_delete_alias_action
+label: 'Delete URL alias'
+type: node
+plugin: node_delete_alias_action
+configuration: {  }
